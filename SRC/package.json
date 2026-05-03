@@ -1,0 +1,29 @@
+{
+  "name": "gpt-chatbot-backend",
+  "version": "1.0.0",
+  "description": "A simple Node.js backend for GPT-2 chatbot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "build": "echo \"No build step\""
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "@huggingface/transformers": "^4.10.0",
+    "nodemon": "^2.0.7"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": "14.x"
+  }
+  "keywords": [
+    "gpt-2",
+    "chatbot",
+    "node",
+    "express",
+    "transformers"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+}
